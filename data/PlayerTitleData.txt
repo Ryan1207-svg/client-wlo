@@ -22,7 +22,7 @@
 109,pic,Style Icon
 110,pic,Zeus Slayer
 111,pic,Olympian
-//
+112,text,Castle Lord
 //
 //
 //
