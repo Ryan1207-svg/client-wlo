@@ -22,7 +22,27 @@
 109,pic,Style Icon
 110,pic,Zeus Slayer
 111,pic,Olympian
-112,text,Castle Lord
+112,pic,Castle Lord
+113,pic,Angler
+114,pic,Master Angler
+115,pic,Treasure Hunter
+116,pic,Siege Breaker
+117,pic,Palace Conqueror
+118,pic,Arena Champion
+119,pic,Pet Whisperer
+120,pic,Reborn
+121,pic,Legend
+122,pic,Dragon Slayer
+123,pic,Star Collector
+124,pic,Tycoon
+125,pic,Master Crafter
+126,pic,Explorer
+127,pic,Moonwalker
+128,pic,Mars Pioneer
+129,pic,Guild Master
+130,pic,Veteran
+131,pic,Lucky Star
+132,pic,Grand Alchemist
 //
 //
 //
