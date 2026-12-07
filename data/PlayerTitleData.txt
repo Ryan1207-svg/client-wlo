@@ -3,25 +3,27 @@
 // KEEP THIS FILE AT 256 LINES OR MORE: the client sizes its title table by the NUMBER OF LINES (aLogin 0x16f960:
 // SetLength(table; lines + 1)) and files each title at table[id] - an id at or above the line count is never found
 // (no picture / text) and writes past the table. The // lines below only pad the count.
-2,pic,Moderator
-3,pic,Designer
-4,pic,Champion
-86,pic,Duelist
-97,pic,Hauntmaster
-98,pic,Hostess
-99,pic,Hostess
-100,pic,Officer
-101,pic,Alchemist
-102,pic,Devoted
-103,pic,Ambassador
-104,pic,Beastkeeper
-105,pic,Bestiarist
-106,pic,Codex Master
-107,pic,Fashionista
-108,pic,Trendsetter
-109,pic,Style Icon
-110,pic,Zeus Slayer
-111,pic,Olympian
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+//
+// (Ryan 2026-12-07) the Safe Haven titles (2-4 Moderator / Designer / Champion, 86 Duelist, 97-111 Hauntmaster ... Olympian)
+// were taken out: only our own titles stay. Each removed line became a // line, so the line count is the same.
 112,pic,Castle Lord
 113,pic,Angler
 114,pic,Master Angler
